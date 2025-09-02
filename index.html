@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Online Quiz Maker</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🧠 Quiz Maker</h1>
+      <nav>
+        <button onclick="showSection('home')">🏠 Home</button>
+        <button onclick="showSection('create')">🛠️ Create</button>
+        <button id="takeQuizBtn">🎯 Take Quiz</button>
+        <button class="danger-btn" onclick="deleteQuiz()">🗑️ Delete All Questions</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home">
+        <h2>Welcome to Quiz Maker 👋</h2>
+        <p>Create quizzes, test your knowledge, and challenge your friends – all in one place.</p>
+      </section>
+
+      <!-- Create Quiz -->
+      <section id="create" style="display:none;">
+        <h2>Create a Quiz</h2>
+        <form id="quizForm">
+          <input type="text" id="question" placeholder="Question" required />
+          <input type="text" id="option1" placeholder="Option 1" required />
+          <input type="text" id="option2" placeholder="Option 2" required />
+          <input type="text" id="option3" placeholder="Option 3" required />
+          <input type="text" id="option4" placeholder="Option 4" required />
+          <input type="number" id="correct" placeholder="Correct option number (1-4)" min="1" max="4" required />
+          <button type="submit" class="primary-btn">➕ Add Question</button>
+        </form>
+        <button class="secondary-btn" onclick="startQuiz()">✅ Save Quiz</button>
+        <p id="saveMsg" class="status-msg"></p>
+      </section>
+
+      <!-- Take Quiz -->
+      <section id="take" style="display:none;">
+        <h2>Take a Quiz</h2>
+        <div id="quizContainer"></div>
+        <button class="primary-btn" onclick="submitQuiz()">📊 Submit Quiz</button>
+        <p id="result" class="status-msg"></p>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <p>© 2025 Quiz Maker by Kushal Gowda R</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
