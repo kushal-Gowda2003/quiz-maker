@@ -1,19 +1,26 @@
 # 🎯 Quiz Maker
 
 A simple and interactive Quiz Maker application that allows users to take quizzes and view scores.  
-
-
----
-
-## 🚀 Features
-- Create and manage quizzes easily
-- Multiple-choice questions
-- Score calculation at the end
-- User-friendly interface
-- Lightweight and customizable
+This project was built as part of my learning journey in **Web Development**.
 
 ---
 
-## 🛠️ Tech Stack
-- **Language/Framework**: HTML,JAVASCRIPT,CSS
-- **Tools**: Git, VS Code
+## 🚀 Live Demo
+🔗 [Try the Quiz Maker here](https://kushal-gowda2003.github.io/quiz-maker/ )
+
+---
+
+## 🛠️ Features
+- Multiple-choice quiz questions  
+- Score calculation at the end  
+- User-friendly and responsive interface  
+- Built only with **HTML, CSS, and JavaScript**  
+
+---
+
+## 📂 Project Structure
+quiz-maker/
+│── index.html       # Main HTML file
+│── style.css        # Styling
+│── script.js        # Quiz logic
+│── README.md        # Documentation
